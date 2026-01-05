@@ -1,0 +1,17 @@
+#include<iostream>
+using namespace std;
+
+// object size and pedding concept
+class a
+{
+    char c;
+    int b;
+    char d;
+    double e;
+};
+
+int main()
+{
+    a obj;
+    cout<<sizeof(obj)<<" ";
+}

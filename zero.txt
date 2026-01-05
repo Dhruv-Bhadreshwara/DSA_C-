@@ -1,0 +1,4 @@
+Original data
+2 3 4 5 1 
+Sorted data
+1 2 3 4 5 
